@@ -1,0 +1,9 @@
+# UnlimitedBD Camera Motion Smoothness
+
+> Estimate bounded global frame translation through image matching and flag abrupt changes in apparent motion between reliable matches.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+10 fps downsampled, 24x24 grayscale translation proxy. It cannot isolate camera motion from moving objects or certify cinematic motion, rotation, optical flow or perceived smoothness.

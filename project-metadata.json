@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-camera-motion-smoothness",
+  "title": "UnlimitedBD Camera Motion Smoothness",
+  "summary": "Estimate bounded global frame translation through image matching and flag abrupt changes in apparent motion between reliable matches.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library; separately installed FFmpeg and FFprobe for media mode",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic JSON example schema or trusted local media",
+    "outputs": "Deterministic JSON review evidence (timing benchmark measurements vary); no external side effects.",
+    "limitations": "10 fps downsampled, 24x24 grayscale translation proxy. It cannot isolate camera motion from moving objects or certify cinematic motion, rotation, optical flow or perceived smoothness. Media mode uses only trusted local files up to 512 MiB, installed FFmpeg/FFprobe, and bounded sample windows (generally first 30 seconds; native frames capped at 1800). No video upload or modification. External FFmpeg distribution licenses apply."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "media_io.py",
+    "fixtures.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "camera-motion",
+    "motion-estimation",
+    "video-quality",
+    "stutter",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#CameraMotion",
+    "#MotionEstimation",
+    "#VideoQuality",
+    "#Stutter",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Estimate bounded global frame translation through image matching and flag abrupt changes in apparent motion between reliable matches. 10 fps downsampled, 24x24 grayscale translation proxy. It cannot isolate camera motion from moving objects or certify cinematic motion, rotation, optical flow or perceived smoothness.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
